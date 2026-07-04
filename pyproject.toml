@@ -1,0 +1,10 @@
+[project]
+name = "logrot-sqlite"
+version = "0.1.0"
+description = "Size-based nginx log rotation with a sqlite index"
+requires-python = ">=3.10"
+authors = [{ name = "ltrajamie" }]
+dependencies = []
+
+[project.scripts]
+logrot = "logrot.cli:main"
